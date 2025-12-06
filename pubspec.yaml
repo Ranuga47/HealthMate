@@ -1,0 +1,29 @@
+name: healthmate
+description: "Simple health related flutter project"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.0.5
+  cupertino_icons: ^1.0.8
+
+  # Database packages
+  sqflite: ^2.2.0
+  path_provider: ^2.0.14
+  path: ^1.8.2
+  intl: ^0.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
